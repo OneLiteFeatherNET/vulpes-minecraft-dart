@@ -70,12 +70,13 @@ final class EnumSchema extends ComponentSchema {
   const EnumSchema(this.values);
 }
 
-/// A list of [element] values with an optional [maxLength].
+/// A list of [element] values with an optional [minLength] and [maxLength].
 final class ListSchema extends ComponentSchema {
   final ComponentSchema element;
+  final int? minLength;
   final int? maxLength;
 
-  const ListSchema(this.element, {this.maxLength});
+  const ListSchema(this.element, {this.minLength, this.maxLength});
 }
 
 /// An object with named [fields].
