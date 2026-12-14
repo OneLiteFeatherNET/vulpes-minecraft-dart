@@ -8,10 +8,12 @@ final Map<String, Biome> _biomeByKey = {for (final e in Biome.values) e.key: e};
 enum Biome implements Keyed {
   bambooJungle('Bamboo Jungle', 'minecraft:bamboo_jungle', 0.95, 0.9, true),
   basaltDeltas('Basalt Deltas', 'minecraft:basalt_deltas', 2.0, 0.0, false),
+  beach('Beach', 'minecraft:beach', 0.8, 0.4, true),
   birchForest('Birch Forest', 'minecraft:birch_forest', 0.6, 0.6, true),
   cherryGrove('Cherry Grove', 'minecraft:cherry_grove', 0.5, 0.8, true),
   coldOcean('Cold Ocean', 'minecraft:cold_ocean', 0.5, 0.5, true),
   crimsonForest('Crimson Forest', 'minecraft:crimson_forest', 2.0, 0.0, false),
+  dappledForest('Dappled Forest', 'minecraft:dappled_forest', 0.6, 0.6, true),
   darkForest('Dark Forest', 'minecraft:dark_forest', 0.7, 0.8, true),
   deepDark('Deep Dark', 'minecraft:deep_dark', 0.8, 0.4, true),
   deepFrozenOcean('Deep Frozen Ocean', 'minecraft:deep_frozen_ocean', 0.5, 0.5, true),
@@ -30,6 +32,7 @@ enum Biome implements Keyed {
   iceSpikes('Ice Spikes', 'minecraft:ice_spikes', 0.0, 0.5, true),
   jaggedPeaks('Jagged Peaks', 'minecraft:jagged_peaks', -0.7, 0.9, true),
   jungle('Jungle', 'minecraft:jungle', 0.95, 0.9, true),
+  lukewarmOcean('Lukewarm Ocean', 'minecraft:lukewarm_ocean', 0.5, 0.5, true),
   lushCaves('Lush Caves', 'minecraft:lush_caves', 0.5, 0.5, true),
   mangroveSwamp('Mangrove Swamp', 'minecraft:mangrove_swamp', 0.8, 0.9, true),
   meadow('Meadow', 'minecraft:meadow', 0.5, 0.8, true),
@@ -39,13 +42,17 @@ enum Biome implements Keyed {
   oldGrowthSpruceTaiga('Old Growth Spruce Taiga', 'minecraft:old_growth_spruce_taiga', 0.25, 0.8,
       true),
   paleGarden('Pale Garden', 'minecraft:pale_garden', 0.7, 0.8, true),
+  river('River', 'minecraft:river', 0.5, 0.5, true),
   savanna('Savanna', 'minecraft:savanna', 2.0, 0.0, false),
+  savannaPlateau('Savanna Plateau', 'minecraft:savanna_plateau', 2.0, 0.0, false),
   snowyBeach('Snowy Beach', 'minecraft:snowy_beach', 0.05, 0.3, true),
+  snowyPlains('Snowy Plains', 'minecraft:snowy_plains', 0.0, 0.5, true),
   snowySlopes('Snowy Slopes', 'minecraft:snowy_slopes', -0.3, 0.9, true),
   snowyTaiga('Snowy Taiga', 'minecraft:snowy_taiga', -0.5, 0.4, true),
   soulSandValley('Soul Sand Valley', 'minecraft:soul_sand_valley', 2.0, 0.0, false),
   sparseJungle('Sparse Jungle', 'minecraft:sparse_jungle', 0.95, 0.8, true),
   stonyPeaks('Stony Peaks', 'minecraft:stony_peaks', 1.0, 0.3, true),
+  stonyShore('Stony Shore', 'minecraft:stony_shore', 0.2, 0.3, true),
   sulfurCaves('Sulfur Caves', 'minecraft:sulfur_caves', 0.8, 0.4, true),
   sunflowerPlains('Sunflower Plains', 'minecraft:sunflower_plains', 0.8, 0.4, true),
   swamp('Swamp', 'minecraft:swamp', 0.8, 0.9, true),
@@ -54,7 +61,8 @@ enum Biome implements Keyed {
   warmOcean('Warm Ocean', 'minecraft:warm_ocean', 0.5, 0.5, true),
   warpedForest('Warped Forest', 'minecraft:warped_forest', 2.0, 0.0, false),
   windsweptGravellyHills('Windswept Gravelly Hills', 'minecraft:windswept_gravelly_hills', 0.2, 0.3,
-      true);
+      true),
+  woodedBadlands('Wooded Badlands', 'minecraft:wooded_badlands', 2.0, 0.0, false);
 
   @override
   final String displayName;

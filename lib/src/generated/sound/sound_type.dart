@@ -9,8 +9,13 @@ enum SoundType implements Keyed {
   block('Block', 'block'),
   entity('Entity', 'entity'),
   music('Music', 'music'),
+  musicDisc('Music Disc', 'music_disc'),
   item('Item', 'item'),
-  ambient('Ambient', 'ambient');
+  ambient('Ambient', 'ambient'),
+  ui('Ui', 'ui'),
+  event('Event', 'event'),
+  weather('Weather', 'weather'),
+  misc('Misc', 'misc');
 
   @override
   final String displayName;

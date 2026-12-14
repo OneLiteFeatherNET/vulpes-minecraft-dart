@@ -6,12 +6,12 @@ import '../../api/keyed.dart';
 final Map<String, MusicSound> _musicSoundByKey = {for (final e in MusicSound.values) e.key: e};
 
 enum MusicSound implements Keyed {
-  creativeCreative('Creative creative', 'minecraft:music.creative'),
-  creditsCredits('Credits credits', 'minecraft:music.credits'),
-  dragonDragon('Dragon dragon', 'minecraft:music.dragon'),
-  endEnd('End end', 'minecraft:music.end'),
-  gameGame('Game game', 'minecraft:music.game'),
-  menuMenu('Menu menu', 'minecraft:music.menu'),
+  creative('Creative', 'minecraft:music.creative'),
+  credits('Credits', 'minecraft:music.credits'),
+  dragon('Dragon', 'minecraft:music.dragon'),
+  end('End', 'minecraft:music.end'),
+  game('Game', 'minecraft:music.game'),
+  menu('Menu', 'minecraft:music.menu'),
   netherBasaltDeltas('Nether basalt Deltas', 'minecraft:music.nether.basalt_deltas'),
   netherCrimsonForest('Nether crimson Forest', 'minecraft:music.nether.crimson_forest'),
   netherNetherWastes('Nether nether Wastes', 'minecraft:music.nether.nether_wastes'),
@@ -38,7 +38,7 @@ enum MusicSound implements Keyed {
   overworldStonyPeaks('Overworld stony Peaks', 'minecraft:music.overworld.stony_peaks'),
   overworldSulfurCaves('Overworld sulfur Caves', 'minecraft:music.overworld.sulfur_caves'),
   overworldSwamp('Overworld swamp', 'minecraft:music.overworld.swamp'),
-  underWaterUnderWater('Under Water under Water', 'minecraft:music.under_water');
+  underWater('Under Water', 'minecraft:music.under_water');
 
   @override
   final String displayName;
